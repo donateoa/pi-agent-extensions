@@ -1,5 +1,5 @@
 {
-  "name": "pi-images",
+  "name": "pi-agent-extensions",
   "version": "0.1.0",
   "private": true,
   "description": "Pi extensions: image attachments from pasted paths, macOS image picker, custom footer",

@@ -1,4 +1,4 @@
-# pi-images
+# pi-agent-extensions
 
 Tre estensioni per [pi](https://github.com/earendil-works/pi), pensate per macOS.
 
@@ -22,10 +22,10 @@ pi carica automaticamente ogni `*.ts` in `~/.pi/agent/extensions/`, per tutte le
 ### Opzione B — come pacchetto pi (riproducibile)
 
 ```bash
-pi install git:github.com/<utente>/pi-images
+pi install git:github.com/donateoa/pi-agent-extensions
 ```
 
-Pinnabile a un ref: `pi install git:github.com/<utente>/pi-images@v0.1.0`.
+Pinnabile a un ref: `pi install git:github.com/donateoa/pi-agent-extensions@v0.1.0`.
 
 ### Verifica
 
