@@ -1,14 +1,16 @@
 {
   "name": "pi-agent-extensions",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
-  "description": "Pi extensions: image attachments from pasted paths, macOS image picker, custom footer",
+  "description": "Pi extensions: image attachments from pasted paths, macOS image picker, custom footer, advisor/consultant flow",
   "keywords": ["pi-package", "pi-extension"],
   "pi": {
     "extensions": [
       "./attach-image.ts",
       "./pick-image.ts",
-      "./custom-footer.ts"
+      "./custom-footer.ts",
+      "./advisor.ts",
+      "./consulente.ts"
     ]
   }
 }
