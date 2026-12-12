@@ -1,0 +1,14 @@
+{
+  "name": "pi-images",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Pi extensions: image attachments from pasted paths, macOS image picker, custom footer",
+  "keywords": ["pi-package", "pi-extension"],
+  "pi": {
+    "extensions": [
+      "./attach-image.ts",
+      "./pick-image.ts",
+      "./custom-footer.ts"
+    ]
+  }
+}
